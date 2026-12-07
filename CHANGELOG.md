@@ -31,6 +31,10 @@ PlatformIO project. It versions on its own (`library.json`); see below.
 
 ## Hardware
 
+### 100 mm prototype (unreleased)
+
+- Import the experimental Soundwell SM10001-style PCB and fader footprint for evaluation with the Behringer MF100T. The 60 mm design and release artifacts are unchanged. Fit and electrical bring-up are pending.
+
 ### v1
 
 All boards built to date - all are essentially identical, with minor changes

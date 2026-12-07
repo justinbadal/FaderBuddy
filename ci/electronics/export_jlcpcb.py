@@ -35,7 +35,7 @@ logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
 
 
-def export_jlcpcb(pcb, schematic, alt_fields, release_prefix, no_drc):
+def export_jlcpcb(pcb, schematic, alt_fields, release_prefix, no_drc, assembly_ignore=()):
     pcb_file = os.path.abspath(pcb)
 
     output_dir = os.path.join(electronics_root, 'build', os.path.splitext(os.path.basename(pcb_file))[0] + '-jlc')
@@ -60,6 +60,8 @@ def export_jlcpcb(pcb, schematic, alt_fields, release_prefix, no_drc):
                 '--field',
             ]
             command.append(','.join(alt_fields + ['LCSC']))
+            if assembly_ignore:
+                command += ['--ignore', ','.join(assembly_ignore)]
         command += [
             pcb_file,
             output_dir,
@@ -76,5 +78,8 @@ if __name__ == '__main__':
     parser.add_argument('--alt-fields', nargs='+', default=[])
     parser.add_argument('--release-prefix', type=str, required=True, help='Tag prefix to check if this is a tagged/versioned release. E.g. "releases/" for tags like "releases/v1.0"')
     parser.add_argument('--no-drc', action='store_true')
+    parser.add_argument('--assembly-ignore', nargs='+', default=[], metavar='REF',
+                        help='Exclude hand-installed components from the assembly BOM and positions')
     args = parser.parse_args()
-    export_jlcpcb(args.pcb, args.assembly_schematic, args.alt_fields, args.release_prefix, args.no_drc)
+    export_jlcpcb(args.pcb, args.assembly_schematic, args.alt_fields, args.release_prefix,
+                  args.no_drc, assembly_ignore=args.assembly_ignore)

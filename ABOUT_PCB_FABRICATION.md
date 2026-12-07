@@ -50,6 +50,34 @@ To depanelize: snap off the top and bottom rails first, then the left and right 
 
 </details>
 
+### 100 mm MF100T prototype
+
+The [Me-Phew 100 mm layout](https://github.com/Me-Phew/FaderBuddy/commit/f19ce710321c7c0421c431bc799edb9c026f9756) is available locally as `electronics/fader_buddy_100mm.kicad_pro` (with matching schematic and PCB). It targets the Soundwell SM10001-style fader footprint (`SM10001NKA0X-HA1`). The linked design is untested, and interchangeability with a particular Behringer MF100T sample has **not** been verified. The normal release artifacts and panelization still target the 60 mm board.
+
+The 100 mm schematic has the same net connections and non-fader components as the 60 mm schematic. KiCad 10 reports zero PCB errors, unconnected items or schematic parity issues, and one back-silkscreen warning for the knockout version text. Schematic ERC reports the same nine warnings as the 60 mm project, with no errors. These checks do not validate the physical fader footprint.
+
+#### Drawing and power review
+
+The [Soundwell catalog drawing](https://www.soundwell.hk/action/download?file=299) for the **SM10001NKA0X-HA1** matches all eight hole locations and drill diameters in the exported PCB solid. From the four-pin row, the chassis tabs are 7.15 mm toward the motor and the motor pins are 93.35 mm away. The four-pin row is spaced at 3.75 mm; the motor pair is spaced at 8 mm. The six electrical holes are Ø1.5 mm and the two chassis tab holes are Ø2 mm. The fader has 120 mm panel mounting centers (M3), a 146.5 mm overall length and 100 mm travel. These are fader dimensions, not PCB mounting screw locations. The drawing also shows a distinct **SM10002** variant; do not substitute that variant based on travel alone.
+
+[Behringer's MF100T photos and specs](https://www.behringer.com/en/products/0701-abv) show the same terminal arrangement and a 10 kΩ linear track, but do not identify the Soundwell part number or give mounting dimensions. So the drawing match justifies a direct-mount prototype, not a production order or a claim of verified MF100T fit.
+
+[Soundwell specifies 6–10 V DC](https://www.soundwell-cn.com/en/m/products/detail/384) for this motor. The standard FaderBuddy 5 V rail is below that range. For a prototype, use separate supplies with common ground, **JP4 open**, logic voltage matched to the I²C bus, and a current-limited **6 V Vmot** starting point for the Soundwell part (check the actual motor marking before applying power to an MF100T). The [DRV8837](https://www.ti.com/lit/ds/symlink/drv8837.pdf) supports up to 11 V on VM, and the specified motor-rail caps are 16 V ([C3](https://www.lcsc.com/product-detail/C340722.html)), 50 V ([C4](https://www.lcsc.com/product-detail/C14663.html)), and 25 V ([C5](https://www.lcsc.com/product-detail/C602037.html)). This does not qualify the assembled board at higher voltage: watch startup current and rail overshoot during stops/reversals. Do not connect a 6 V motor rail to Vio.
+
+#### First-article fabrication (PROTO A)
+
+From the repo root, with KiCad 10 and KiKit 1.8 installed, generate the single-board package:
+
+```sh
+python3 ci/electronics/export_jlcpcb.py --release-prefix '' \
+  --assembly-schematic electronics/fader_buddy_100mm.kicad_sch \
+  --assembly-ignore A1 J1 J3 -- electronics/fader_buddy_100mm.kicad_pcb
+```
+
+Use `gerbers.zip`, `bom.csv`, and `pos.csv` from `electronics/build/fader_buddy_100mm-jlc/`. The BOM and placement data contain 16 SMT locations. `A1` (the fader) and `J1`/`J3` (the optional through-hole daisy-chain connectors) are hand-installed and remain in the drill/copper files, not the SMT order. Review orientations and part availability in the assembler's preview. Use the same 1.6 mm, lead-free HASL stackup as the 60 mm board; this prototype is not panelized.
+
+Build one unit before ordering an assembled batch. Check that the fader seats without forcing pins and that components and connectors clear the chassis. With power off, verify the potentiometer ends and wiper (`1`/`3` and `2`), motor (`A`/`B`), touch (`T`), and chassis tabs (`MP`). The board expects `1` on VCC and `3` and `MP` on GND. Then try the existing firmware: check feedback direction, run self-calibration, read the motor characterization result, and test full-stroke moves, touch takeover, and haptics before changing gains.
+
 ### Assembly
 
 The PCB comes fully assembled from Bezek Labs LLC and JLCPCB. The only soldering required is attaching the PCB to the fader itself and the optional daisy-chaining headers, which are all through-hole connections:
