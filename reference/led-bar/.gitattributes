@@ -1,0 +1,8 @@
+# Preserve tool-exported model bytes, including line endings and padding.
+*.step -text -whitespace
+*.stl -text
+*.FCStd -text
+*.3mf -text
+*.kicad_pcb -text
+# Original build guides use Markdown hard line breaks.
+mechanical/**/README.md whitespace=-blank-at-eol

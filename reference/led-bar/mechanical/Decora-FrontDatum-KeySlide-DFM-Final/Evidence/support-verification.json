@@ -1,0 +1,354 @@
+{
+  "method": "Bambu object ID matched to slice_info; positive filament feed with XY motion, excluding retract/unretract and purge; grams from filament cross-section and preset density",
+  "original_PETG": {
+    "FrontInsert": {
+      "Support": {
+        "moves": 1625,
+        "filament_mm": 476.6136,
+        "path_mm": 12390.653,
+        "estimated_grams": 1.45592
+      },
+      "Support transition": {
+        "moves": 301,
+        "filament_mm": 96.0886,
+        "path_mm": 2421.991,
+        "estimated_grams": 0.29352
+      },
+      "Support interface": {
+        "moves": 637,
+        "filament_mm": 160.4943,
+        "path_mm": 4081.02,
+        "estimated_grams": 0.49026
+      }
+    },
+    "SaddleRight": {
+      "Support": {
+        "moves": 2258,
+        "filament_mm": 459.811,
+        "path_mm": 11924.504,
+        "estimated_grams": 1.40459
+      },
+      "Support interface": {
+        "moves": 234,
+        "filament_mm": 56.1905,
+        "path_mm": 1521.405,
+        "estimated_grams": 0.17165
+      },
+      "Support transition": {
+        "moves": 125,
+        "filament_mm": 32.8083,
+        "path_mm": 881.163,
+        "estimated_grams": 0.10022
+      }
+    },
+    "SaddleLeft": {
+      "Support": {
+        "moves": 2307,
+        "filament_mm": 464.7859,
+        "path_mm": 12052.353,
+        "estimated_grams": 1.41979
+      },
+      "Support interface": {
+        "moves": 226,
+        "filament_mm": 55.1701,
+        "path_mm": 1490.92,
+        "estimated_grams": 0.16853
+      },
+      "Support transition": {
+        "moves": 125,
+        "filament_mm": 32.8094,
+        "path_mm": 881.202,
+        "estimated_grams": 0.10022
+      }
+    },
+    "ShoeLeft": {
+      "Support transition": {
+        "moves": 93,
+        "filament_mm": 19.8371,
+        "path_mm": 652.235,
+        "estimated_grams": 0.0606
+      },
+      "Support interface": {
+        "moves": 138,
+        "filament_mm": 40.2452,
+        "path_mm": 1323.255,
+        "estimated_grams": 0.12294
+      }
+    },
+    "ShoeRight": {
+      "Support transition": {
+        "moves": 93,
+        "filament_mm": 19.8371,
+        "path_mm": 652.25,
+        "estimated_grams": 0.0606
+      },
+      "Support interface": {
+        "moves": 138,
+        "filament_mm": 39.8951,
+        "path_mm": 1311.766,
+        "estimated_grams": 0.12187
+      }
+    }
+  },
+  "DFM": {
+    "PETG": {
+      "FrontInsert": {
+        "Support": {
+          "moves": 1433,
+          "filament_mm": 307.5553,
+          "path_mm": 7984.521,
+          "estimated_grams": 0.93949
+        },
+        "Support transition": {
+          "moves": 451,
+          "filament_mm": 53.8319,
+          "path_mm": 1353.454,
+          "estimated_grams": 0.16444
+        },
+        "Support interface": {
+          "moves": 881,
+          "filament_mm": 105.41,
+          "path_mm": 2658.354,
+          "estimated_grams": 0.322
+        }
+      },
+      "SaddleRight": {
+        "Support": {
+          "moves": 2615,
+          "filament_mm": 312.3252,
+          "path_mm": 8111.271,
+          "estimated_grams": 0.95406
+        },
+        "Support interface": {
+          "moves": 364,
+          "filament_mm": 36.3891,
+          "path_mm": 995.048,
+          "estimated_grams": 0.11116
+        },
+        "Support transition": {
+          "moves": 207,
+          "filament_mm": 18.7292,
+          "path_mm": 509.951,
+          "estimated_grams": 0.05721
+        }
+      },
+      "SaddleLeft": {
+        "Support": {
+          "moves": 2626,
+          "filament_mm": 317.3263,
+          "path_mm": 8232.927,
+          "estimated_grams": 0.96934
+        },
+        "Support interface": {
+          "moves": 368,
+          "filament_mm": 36.3962,
+          "path_mm": 995.459,
+          "estimated_grams": 0.11118
+        },
+        "Support transition": {
+          "moves": 204,
+          "filament_mm": 18.7337,
+          "path_mm": 509.595,
+          "estimated_grams": 0.05723
+        }
+      },
+      "ShoeLeft": {
+        "Support transition": {
+          "moves": 136,
+          "filament_mm": 11.5257,
+          "path_mm": 378.955,
+          "estimated_grams": 0.03521
+        },
+        "Support interface": {
+          "moves": 260,
+          "filament_mm": 22.366,
+          "path_mm": 735.38,
+          "estimated_grams": 0.06832
+        }
+      },
+      "ShoeRight": {
+        "Support transition": {
+          "moves": 142,
+          "filament_mm": 11.4448,
+          "path_mm": 376.305,
+          "estimated_grams": 0.03496
+        },
+        "Support interface": {
+          "moves": 262,
+          "filament_mm": 22.4758,
+          "path_mm": 739.007,
+          "estimated_grams": 0.06866
+        }
+      }
+    },
+    "PLA": {
+      "TransparentCollector": {}
+    },
+    "Fit-PETG": {
+      "BladeChannelCoupon": {
+        "Support": {
+          "moves": 950,
+          "filament_mm": 116.1703,
+          "path_mm": 3030.692,
+          "estimated_grams": 0.35487
+        },
+        "Support interface": {
+          "moves": 174,
+          "filament_mm": 16.0651,
+          "path_mm": 466.347,
+          "estimated_grams": 0.04907
+        },
+        "Support transition": {
+          "moves": 104,
+          "filament_mm": 8.1034,
+          "path_mm": 233.893,
+          "estimated_grams": 0.02475
+        }
+      },
+      "OpticSeatCoupon": {},
+      "CarrierChannelCoupon": {
+        "Support transition": {
+          "moves": 54,
+          "filament_mm": 3.0654,
+          "path_mm": 100.791,
+          "estimated_grams": 0.00936
+        },
+        "Support interface": {
+          "moves": 86,
+          "filament_mm": 5.7398,
+          "path_mm": 188.724,
+          "estimated_grams": 0.01753
+        }
+      }
+    },
+    "Fit-PLA": {
+      "ClearEndCoupon": {}
+    }
+  },
+  "full_PETG_total_grams": {
+    "original": 5.97071,
+    "DFM": 3.89326
+  },
+  "critical_roi_clipped_support_segments": {
+    "Optic throat": {
+      "Original": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      },
+      "DFM": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      }
+    },
+    "Upper screw seats": {
+      "Original": {
+        "Support": 55,
+        "Support interface": 50,
+        "Support transition": 28
+      },
+      "DFM": {
+        "Support": 467,
+        "Support interface": 116,
+        "Support transition": 67
+      }
+    },
+    "Saddle blade flats": {
+      "Original": {
+        "Support": 0,
+        "Support interface": 7,
+        "Support transition": 0
+      },
+      "DFM": {
+        "Support": 0,
+        "Support interface": 16,
+        "Support transition": 0
+      }
+    },
+    "Shoe carrier flats": {
+      "Original": {
+        "Support": 0,
+        "Support interface": 7,
+        "Support transition": 0
+      },
+      "DFM": {
+        "Support": 0,
+        "Support interface": 15,
+        "Support transition": 0
+      }
+    },
+    "Saddle bridge ramp": {
+      "Original": {
+        "Support": 52,
+        "Support interface": 4,
+        "Support transition": 2
+      },
+      "DFM": {
+        "Support": 32,
+        "Support interface": 23,
+        "Support transition": 12
+      }
+    },
+    "Shoe key support": {
+      "Original": {
+        "Support": 0,
+        "Support interface": 58,
+        "Support transition": 31
+      },
+      "DFM": {
+        "Support": 0,
+        "Support interface": 52,
+        "Support transition": 32
+      }
+    }
+  },
+  "coupon_roi_clipped_support_segments": {
+    "Optic end": {
+      "Full": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      },
+      "Coupon": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      }
+    },
+    "Blade channel": {
+      "Full": {
+        "Support": 0,
+        "Support interface": 16,
+        "Support transition": 0
+      },
+      "Coupon": {
+        "Support": 0,
+        "Support interface": 16,
+        "Support transition": 0
+      }
+    },
+    "Carrier channel": {
+      "Full": {
+        "Support": 0,
+        "Support interface": 15,
+        "Support transition": 0
+      },
+      "Coupon": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      }
+    }
+  },
+  "support_positive_segments_in_protected_regions": {
+    "SaddleRight": 0,
+    "ShoeRight": 0,
+    "FrontInsert": 0,
+    "SaddleLeft": 0,
+    "ShoeLeft": 0,
+    "BladeChannelCoupon": 0,
+    "CarrierChannelCoupon": 0,
+    "OpticSeatCoupon": 0
+  }
+}

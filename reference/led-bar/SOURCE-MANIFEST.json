@@ -1,0 +1,1069 @@
+{
+  "source_repo": "git@git.servrar.net:justin/ledbar.git",
+  "source_head": "d411da20fa8034d08bf19c8edc2750dba6d10dc9",
+  "includes_local_artifacts": true,
+  "files": {
+    "mechanical/Decora-FrontDatum-BroadTray-R1/BroadTray-R1-H2C-PETG.3mf": {
+      "size": 2023169,
+      "sha256": "3caf99c3984746bca95466d1554f718ff88f8c190fc8a23ebf99c2f099546cd7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/BroadTray-R1-H2C-PETG.3mf"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/BroadTray-R1-H2C-PLA.3mf": {
+      "size": 79992,
+      "sha256": "c9362bfc1d4dbf03281d2bcb698bbc146fc1f212b1e15340123904576f69393d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/BroadTray-R1-H2C-PLA.3mf"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Evidence/CAD-validation.json": {
+      "size": 2092,
+      "sha256": "53dfe25f06916bcf32cc00c6e0802f3cf51ff08052cbcde02067a3941c26b76c",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Evidence/CAD-validation.json"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Evidence/Slicer-validation.json": {
+      "size": 27175,
+      "sha256": "eac5525c289f3bd85e7b567146b681568c4fcac958840e511f082d2742a71160",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Evidence/Slicer-validation.json"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/01-drop-in.png": {
+      "size": 63673,
+      "sha256": "3ddd4c656ebc9802d1c8c50ef9c3d935e8fc1abe4de2219f7a47837ee5fecbeb",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/01-drop-in.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/02-contact-lands.png": {
+      "size": 57618,
+      "sha256": "a07761bce5b64fc44f686968fee3873bac3a2f8ecb91a8b263daedb56737cd59",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/02-contact-lands.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/03-native-contact-map.png": {
+      "size": 32917,
+      "sha256": "5207edff95c83ace46c6014a0d61fce1038a3e76353998c8c0405981108afeab",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/03-native-contact-map.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/04-deep-collector-section.png": {
+      "size": 34410,
+      "sha256": "9527333bab4d986cec959b2f32e1a3b05404ccde297746e1f115d38d1e71855b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/04-deep-collector-section.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/05-room-side.png": {
+      "size": 46096,
+      "sha256": "266e91c80dd400ebed8d6edcd2a6e9ade958f9452773873831e9018f429fb4c8",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/05-room-side.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/06-optic-and-fork.png": {
+      "size": 45979,
+      "sha256": "f714b7a643a081807dbfe16e4affce091484c9d3705f626bcfcd5fabe0c9072e",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/Gallery/06-optic-and-fork.png"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/MatingReference.FCStd": {
+      "size": 538092,
+      "sha256": "6d8ba35c315d1c29a2dcd9811ca2e40055633f86175f6a7d3f5b4298fb847cea",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/MatingReference.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/MatingReference.step": {
+      "size": 4257274,
+      "sha256": "9fbbe0ac8e3bb34f62719946dec5e646cc7196aea71ba77231dcd8e12e82a7da",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/MatingReference.step"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/BladeBackCap.stl": {
+      "size": 319084,
+      "sha256": "e7ab66916ea9c23a7df8eb8541f9ecff2aabf6f86e1fc0defe069eba5ea7ed2b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/BladeBackCap.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/BladeForeFork.stl": {
+      "size": 3084,
+      "sha256": "62a35e5661c771b93b4a0927fabaa55d32e4ed9cc87f4267da333fa116acdc9a",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/BladeForeFork.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapLeftLower.stl": {
+      "size": 35084,
+      "sha256": "a5cd58abb248a0de9bdec905144761870b422e8d4f06f7531e0b8d2e42b880a5",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapLeftLower.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapLeftUpper.stl": {
+      "size": 35084,
+      "sha256": "5403b1f9c66e700273d36ea32d495174ca4fa2080234774df815ad9ab2066ac3",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapLeftUpper.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapRightLower.stl": {
+      "size": 35084,
+      "sha256": "3f6a6ff4720f9fe89657cc05d343c34345e82ae3210aaa2f079a8cad6d42f991",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapRightLower.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapRightUpper.stl": {
+      "size": 35084,
+      "sha256": "08f92297087ff5300cadee55531e6222832c1bf3d13c8f2de8e1071e9cd4a30a",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierCapRightUpper.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierTray.stl": {
+      "size": 430084,
+      "sha256": "82018e5e481846207d167c7476d420b191f070476dd2b4df6d4c5a562bf60bda",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/CarrierTray.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PETG/FrontInsert.stl": {
+      "size": 991684,
+      "sha256": "f8abcfbe96da21e76a081ff1ec28c32af76f31d9d06c786626a04461b2ef94f1",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PETG/FrontInsert.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PLA-Window/TransparentCollector.stl": {
+      "size": 2884,
+      "sha256": "3b1a5f66b85f95fd69dbe166beca6d0ff87de125557f9c53f174b307a61e920e",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PLA-Window/TransparentCollector.stl"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PrintOnly.FCStd": {
+      "size": 106453,
+      "sha256": "0aaaab7739f865f29700c8a6c19c5fe4c20d5189a14d0894368f8828bbb16e14",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PrintOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/PrintOnly.step": {
+      "size": 749755,
+      "sha256": "d8c8fbf96ec761837f1cbcb9cdb573371f7be9baa49f71d0c4a0b4e695b05ca6",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/PrintOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-BroadTray-R1/README.md": {
+      "size": 8362,
+      "sha256": "2db15f5ac117c1fbe5cb2c83092317d9e47c1902f2fdef731116c5d77c936d9f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-BroadTray-R1/README.md"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Evidence/slicer-verification.json": {
+      "size": 21966,
+      "sha256": "f2f78fa9678e18e3a1ca9e0544b60a5fb8d4bbcfa21f7361c2bd6cd5ae31f03f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Evidence/slicer-verification.json"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Evidence/verification.json": {
+      "size": 1331043,
+      "sha256": "853c32f318de0b4085433a7b5870101601816d90410724c3d5c7f06385ad537c",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Evidence/verification.json"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/01-assembly.png": {
+      "size": 48929,
+      "sha256": "146edc28fef718ab8f93260ccc9d044773b8a93abfa9a132ce37e69a45a28493",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/01-assembly.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/02-datums.png": {
+      "size": 47258,
+      "sha256": "3d04fab45cb42976cf92bffe5881fc06d2e0041dd1f738b4d5e83ee47e95e2ca",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/02-datums.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/03-retainers.png": {
+      "size": 45504,
+      "sha256": "15ff00fceee72d350eff2757a338a50027414c67504377636e9cbd35d1083528",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/Gallery/03-retainers.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/KeySlide-Captive-R1-H2C-PETG.3mf": {
+      "size": 1306269,
+      "sha256": "1e35c87288592d0ec680393644506297f83be25d1df35702e8f9075d4849aeda",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/KeySlide-Captive-R1-H2C-PETG.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/KeySlide-Captive-R1-H2C-PLA.3mf": {
+      "size": 67941,
+      "sha256": "4ceb6b8ca725a93ab0cdb33003522ca505d1ae9d75094a7516ea9c83fadea385",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/KeySlide-Captive-R1-H2C-PLA.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/MatingReference.FCStd": {
+      "size": 589734,
+      "sha256": "d40e21b3e3719f82c11ed5448b0e3d57ccd7030f737e25da589751ee06de6dda",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/MatingReference.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/MatingReference.step": {
+      "size": 4592543,
+      "sha256": "dd2882878eadbe2e59fd8bfced37c284ac0c059a1d0334c27a6fbb7dc1f6ee4b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/MatingReference.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/FrontInsert.stl": {
+      "size": 654484,
+      "sha256": "9296ef6394793f542ee684e417af2ff9c44982d0ce2f96d479629259033d2c72",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/FrontInsert.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/SaddleLeft.stl": {
+      "size": 116784,
+      "sha256": "3ae5d56e1d79b090465099ae88647989b9f36cd38f90ef300b5d4be0f60da3df",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/SaddleLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/SaddleRight.stl": {
+      "size": 116784,
+      "sha256": "f787bc852131e8e6fe181e3a132943468b85847266ab6f7e4f42baf38a18201d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/SaddleRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/ShoeLeft.stl": {
+      "size": 96284,
+      "sha256": "10c4390cd85b6ecd23990b73603961bccbd73473a2c433f91683b694b11c1d03",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/ShoeLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/ShoeRight.stl": {
+      "size": 96284,
+      "sha256": "c4681b556ff2aa693ce1b9794e850c31a7bbe1a7832cb99f21cf90c9bb15f82e",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PETG/ShoeRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PLA-Window/TransparentCollector.stl": {
+      "size": 1484,
+      "sha256": "7f3fccca3b36efdf201e533598b3f3384376980f0319550cf0bd0905a2ae70da",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PLA-Window/TransparentCollector.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PrintOnly.FCStd": {
+      "size": 127442,
+      "sha256": "4aa6a8533d59f353e2265e81195f04e3a9ce2d33a1f7672d63ef9a9d1cbd455b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PrintOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PrintOnly.step": {
+      "size": 950115,
+      "sha256": "15f30651447291fa8e9cad45a4daa8df2fe90c4792b0a85e7c48dbddea2883ce",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/PrintOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-Captive-R1/README.md": {
+      "size": 9709,
+      "sha256": "3b3d5381cc799f5192710ae535029ad69c926e00d7db7bd82d39bb07f7e56629",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-Captive-R1/README.md"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/ClearanceGauges.FCStd": {
+      "size": 3795,
+      "sha256": "648afe0759405daa1a08abb2dd2d3e301aa9936ab9f15d83f4295c612c42eac3",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/ClearanceGauges.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/ClearanceGauges.step": {
+      "size": 15472,
+      "sha256": "b812a33eaf1c92a9101994162a7e8ed8bd7eb011a852a5fd283c0522e5687e44",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/ClearanceGauges.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FitCoupons.FCStd": {
+      "size": 29355,
+      "sha256": "140f34c44a8052f101ce0c205cbf17bcf838b5837f1546915310ed510d27626f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FitCoupons.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FitCoupons.step": {
+      "size": 128092,
+      "sha256": "9ccc6a2bbce704568004729017ec18a10e86b2492a6f05f1eea32e7012ee1e46",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FitCoupons.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FrontInsertOnly.FCStd": {
+      "size": 14372,
+      "sha256": "6e56b67479548b8d74260ccfe4a6a05c9ec15417ce74c76ecf5c2d1b839ebfb7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FrontInsertOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FrontInsertOnly.step": {
+      "size": 93903,
+      "sha256": "a48498cfbe2bf9783ac5c9f822af9f344c238d12cdae670514d4dabbe2a7d156",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/FrontInsertOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/01-seated.png": {
+      "size": 43927,
+      "sha256": "53943c421dae164e41991712aebb081b3c16bf2cfa65d458f1cfb04d5f3072b7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/01-seated.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/02-exploded.png": {
+      "size": 42532,
+      "sha256": "558b35fdd0ffc00d1081a4cb823ca88982d8a1b19b01bc29ae5c8a7e70d4fca0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/02-exploded.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/03-room-side.png": {
+      "size": 37418,
+      "sha256": "d1fcefb4bf37af2ac38c535e84fcac4340d01855e9518c09c939a969feee8c58",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/Gallery/03-room-side.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-Fit-PETG.3mf": {
+      "size": 193913,
+      "sha256": "0b761583c3aa1e054d6220daf43853e9f2dbbd63d370b9892a437f166383134d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-Fit-PETG.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-Fit-PLA.3mf": {
+      "size": 46175,
+      "sha256": "28e1e714269637b6dd7a274c12da1256ba08fb9c21e6fe097227bcd19da62f83",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-Fit-PLA.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-PETG.3mf": {
+      "size": 1138998,
+      "sha256": "bc8137048ca3a8169b24ca0fc566c61a301d4c2110cb4fbef76e553dfcfc0f61",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-PETG.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-PLA.3mf": {
+      "size": 67941,
+      "sha256": "4ceb6b8ca725a93ab0cdb33003522ca505d1ae9d75094a7516ea9c83fadea385",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/KeySlide-DFM-H2C-PLA.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/MatingReference.FCStd": {
+      "size": 487322,
+      "sha256": "d1ccf8b95feff018b82f4e9b18fd563b6b85748514df10b68ba3bcb8158ef5b8",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/MatingReference.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/MatingReference.step": {
+      "size": 3864354,
+      "sha256": "3cfc65bf986164f282ef87ad83030e2d2a11c19945d9c04fce0566cb614c1003",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/MatingReference.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/FrontInsert.stl": {
+      "size": 560884,
+      "sha256": "94eeb522c05b57cbe0af1e47f3a21b35993536f640431c48a6bbea6762818e00",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/FrontInsert.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/SaddleLeft.stl": {
+      "size": 66684,
+      "sha256": "622f2513365c07d1c214d63349216e156d49e22db6f972bf0614f9597e23e4cd",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/SaddleLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/SaddleRight.stl": {
+      "size": 66684,
+      "sha256": "5427e390b2f70253180a56b991da46fb23c71f1cccf4540bddc06db6753225e0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/SaddleRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/ShoeLeft.stl": {
+      "size": 34484,
+      "sha256": "781319ca9c0b2827d5cd01ee7f1fd06473dd17ba8e16a1adfe9d97a95478c9ac",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/ShoeLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/ShoeRight.stl": {
+      "size": 34484,
+      "sha256": "edce18df7377ab1591079db23d14069444b32a6261cbf6edc2e9587ccf0aed35",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PETG/ShoeRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PLA-Window/TransparentCollector.stl": {
+      "size": 1484,
+      "sha256": "7f3fccca3b36efdf201e533598b3f3384376980f0319550cf0bd0905a2ae70da",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PLA-Window/TransparentCollector.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PrintOnly.FCStd": {
+      "size": 69780,
+      "sha256": "5ae3133d9df0bf8a60638658e817ddfb1f558455eabc833671c5b280e6dacfb6",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PrintOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PrintOnly.step": {
+      "size": 455042,
+      "sha256": "c41b36c85349f1eddb956c8a30af49d1129b635fcbfd2db243192ad3e2fc31cc",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/PrintOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/README.md": {
+      "size": 8375,
+      "sha256": "0e78fccd431d1e78458b689a6f13ce656f4b6a35038379addb5e6f8aab3790ee",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-AsBuilt/README.md"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/AUDIT.md": {
+      "size": 10690,
+      "sha256": "ebc9125d8e7a6b6cd7d8af79531e9695826e87612619cd17ed3b4fb45680751d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/AUDIT.md"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/slicer-verification.json": {
+      "size": 24844,
+      "sha256": "168e0de0dae267449d7236a777c1dd49c6dab5f4f0ce1c0a33824a9d2ea8740f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/slicer-verification.json"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/support-verification.json": {
+      "size": 8483,
+      "sha256": "c97c533d328bddaf705208560437502047abcf500d65bb599c367305907984d7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/support-verification.json"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/verification.json": {
+      "size": 561749,
+      "sha256": "5982d6ab96dd48ef5cf33452d9e6ed5e23e21cacc9795cdf30dd0360602927f1",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Evidence/verification.json"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/FrontInsertOnly.FCStd": {
+      "size": 14372,
+      "sha256": "6e56b67479548b8d74260ccfe4a6a05c9ec15417ce74c76ecf5c2d1b839ebfb7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/FrontInsertOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/FrontInsertOnly.step": {
+      "size": 93903,
+      "sha256": "a48498cfbe2bf9783ac5c9f822af9f344c238d12cdae670514d4dabbe2a7d156",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/FrontInsertOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/01-seated.png": {
+      "size": 43927,
+      "sha256": "53943c421dae164e41991712aebb081b3c16bf2cfa65d458f1cfb04d5f3072b7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/01-seated.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/02-exploded.png": {
+      "size": 42532,
+      "sha256": "558b35fdd0ffc00d1081a4cb823ca88982d8a1b19b01bc29ae5c8a7e70d4fca0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/02-exploded.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/03-room-side.png": {
+      "size": 37418,
+      "sha256": "d1fcefb4bf37af2ac38c535e84fcac4340d01855e9518c09c939a969feee8c58",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/Gallery/03-room-side.png"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/INSTALLATION.md": {
+      "size": 7130,
+      "sha256": "92666eefe3ce4c1a11745af67c18120441e3e0aa0980a830dabeba179e395fb2",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/INSTALLATION.md"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/InstallationReference.FCStd": {
+      "size": 550557,
+      "sha256": "b20a5c8fb52dc41a01c3eef77e777d31087bc010e18c601f9c38ed86093878bb",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/InstallationReference.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/InstallationReference.step": {
+      "size": 4350880,
+      "sha256": "9c120569fc363ddc700178914964a7611150af38058c7421e35a718edf558e7f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/InstallationReference.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/KeySlide-Final-H2C-PETG.3mf": {
+      "size": 1893179,
+      "sha256": "01a2e961d4c075cc1b53e8cdbb12f481521bbfca5afdfb2cec33959fbac340d2",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/KeySlide-Final-H2C-PETG.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/KeySlide-Final-H2C-PLA.3mf": {
+      "size": 67941,
+      "sha256": "4ceb6b8ca725a93ab0cdb33003522ca505d1ae9d75094a7516ea9c83fadea385",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/KeySlide-Final-H2C-PLA.3mf"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/MatingReference.FCStd": {
+      "size": 487322,
+      "sha256": "d1ccf8b95feff018b82f4e9b18fd563b6b85748514df10b68ba3bcb8158ef5b8",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/MatingReference.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/MatingReference.step": {
+      "size": 3864354,
+      "sha256": "3cfc65bf986164f282ef87ad83030e2d2a11c19945d9c04fce0566cb614c1003",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/MatingReference.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/OpenRouteMount.FCStd": {
+      "size": 8389,
+      "sha256": "171f0e0ee3afd35cbf12fc08d6e32afef9cd712d2c64d7a0972b1017418c97fe",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/OpenRouteMount.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/OpenRouteMount.step": {
+      "size": 47197,
+      "sha256": "08ab115693393fdbbafc59381fbfd22c6f4461cf353aaf7c51d86af53650bf53",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/OpenRouteMount.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/FrontInsert.stl": {
+      "size": 560884,
+      "sha256": "94eeb522c05b57cbe0af1e47f3a21b35993536f640431c48a6bbea6762818e00",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/FrontInsert.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/OpenRouteMount.stl": {
+      "size": 342084,
+      "sha256": "714fe8959f8a7e98e831d1eee2a5737b79fada919263670118c50f959fc9df74",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/OpenRouteMount.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/SaddleLeft.stl": {
+      "size": 66684,
+      "sha256": "622f2513365c07d1c214d63349216e156d49e22db6f972bf0614f9597e23e4cd",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/SaddleLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/SaddleRight.stl": {
+      "size": 66684,
+      "sha256": "5427e390b2f70253180a56b991da46fb23c71f1cccf4540bddc06db6753225e0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/SaddleRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/ShoeLeft.stl": {
+      "size": 34484,
+      "sha256": "781319ca9c0b2827d5cd01ee7f1fd06473dd17ba8e16a1adfe9d97a95478c9ac",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/ShoeLeft.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/ShoeRight.stl": {
+      "size": 34484,
+      "sha256": "edce18df7377ab1591079db23d14069444b32a6261cbf6edc2e9587ccf0aed35",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PETG/ShoeRight.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PLA-Window/TransparentCollector.stl": {
+      "size": 1484,
+      "sha256": "7f3fccca3b36efdf201e533598b3f3384376980f0319550cf0bd0905a2ae70da",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PLA-Window/TransparentCollector.stl"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PanelPattern.FCStd": {
+      "size": 4496,
+      "sha256": "1a2381b9daca98cac4a5969564b2e65522b9355a164bc10bf6672465822e8f9c",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PanelPattern.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PanelPattern.step": {
+      "size": 23196,
+      "sha256": "5bab48d495d5c72e89bb4863d1a0042e2fb04ce5fa46403ed463bfd21ee9606f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PanelPattern.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PrintOnly.FCStd": {
+      "size": 69780,
+      "sha256": "5ae3133d9df0bf8a60638658e817ddfb1f558455eabc833671c5b280e6dacfb6",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PrintOnly.FCStd"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PrintOnly.step": {
+      "size": 455042,
+      "sha256": "c41b36c85349f1eddb956c8a30af49d1129b635fcbfd2db243192ad3e2fc31cc",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/PrintOnly.step"
+    },
+    "mechanical/Decora-FrontDatum-KeySlide-DFM-Final/README.md": {
+      "size": 6075,
+      "sha256": "203bdd4aef039df8e9561310267056b64e6b32251dc104027a0b164dfc6f4d44",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-FrontDatum-KeySlide-DFM-Final/README.md"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R-H2C-PETG.3mf": {
+      "size": 1158857,
+      "sha256": "3c05b28c4e63602bbc316215eca3fdf2c5fbf94b826a014492da88fb8fe8e4ea",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R-H2C-PETG.3mf"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R-H2C-PLA.3mf": {
+      "size": 67916,
+      "sha256": "27cbc2d2069f328bddae4ca499b21ecbd04af2808a8356f47838d155265a41e7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R-H2C-PLA.3mf"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Box_Reference.FCStd": {
+      "size": 26788,
+      "sha256": "6a9dff44764f1599ae4cb8fc14d0932078a5989273ece97642ed0b91d9473cef",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Box_Reference.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Box_Reference.step": {
+      "size": 171188,
+      "sha256": "82780fa878406fc8dacc7ba4815e2e6c0dbfe26c2f11495171c8067d5456b7d7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Box_Reference.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Cable_Studies.FCStd": {
+      "size": 7177,
+      "sha256": "a13e976ef2e1c4cf7f80c104f2b6bae0b38b349636e00cdb842d8298a5224345",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Cable_Studies.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Cable_Studies.step": {
+      "size": 34780,
+      "sha256": "9988e00f098772acba8dff7f76b8bf3a4d31938614f997e8919fb6a4dbf2bb60",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Cable_Studies.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Candidate_Bridge_Reference.FCStd": {
+      "size": 11160,
+      "sha256": "34c337c1a201a44d5bd7e448e2b790064513cbe259d70a7249dd05ebd44185f5",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Candidate_Bridge_Reference.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Candidate_Bridge_Reference.step": {
+      "size": 79427,
+      "sha256": "8320c50e9362d4fb1e168aad16d3976e2eaeab7855efc4375d28e5fea3c271b7",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Candidate_Bridge_Reference.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Conservative_Gauges.FCStd": {
+      "size": 23744,
+      "sha256": "26c3c4b553f13acfb548a34e595b7dd831fa6dd8c25288fc243d625500638566",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Conservative_Gauges.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Conservative_Gauges.step": {
+      "size": 156364,
+      "sha256": "459491d9e22c6321b9beab80e08001dd16bdf5a813397bed48149efa91904dbe",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Conservative_Gauges.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Print_Only.FCStd": {
+      "size": 67359,
+      "sha256": "f8205401493c2eb6d5010623d366b2670322844230a56a829d4d875399bf7f3c",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Print_Only.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Print_Only.step": {
+      "size": 494635,
+      "sha256": "c53ac5f18d2992ea8b462731fa16bbce14cd7ed2eb492dffd540a632cd99a086",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Print_Only.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Unplugged_Installation.FCStd": {
+      "size": 510951,
+      "sha256": "44b072db256493faf4061ceb14a22420db5eeddc933eb1fbcb124c6b9efbd680",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Unplugged_Installation.FCStd"
+    },
+    "mechanical/Decora-B114R-DirectSupport/B114R_Unplugged_Installation.step": {
+      "size": 4119445,
+      "sha256": "8e2f9a95bee256e8656d682926553b07f84b56cc6d04a11f4f10ee259cfc1cda",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/B114R_Unplugged_Installation.step"
+    },
+    "mechanical/Decora-B114R-DirectSupport/Gallery/01-box-and-install.png": {
+      "size": 39423,
+      "sha256": "b6b692f10d176b4f95b76d96cccfd9219c03ce1be819d7b60cbccbb0059783fb",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/Gallery/01-box-and-install.png"
+    },
+    "mechanical/Decora-B114R-DirectSupport/Gallery/02-room-and-exploded.png": {
+      "size": 40724,
+      "sha256": "17df1a878848d805a94d7d68c4a84354eea1ee8baeac749dfa00c8feabab1d53",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/Gallery/02-room-and-exploded.png"
+    },
+    "mechanical/Decora-B114R-DirectSupport/Gallery/03-pocket-and-section.png": {
+      "size": 37921,
+      "sha256": "16508c649ffdc7cef9716a07b41b53d0c84c0b31fde995132e809fdf45df3db4",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/Gallery/03-pocket-and-section.png"
+    },
+    "mechanical/Decora-B114R-DirectSupport/Gallery/04-Bambu-first-layer.png": {
+      "size": 43367,
+      "sha256": "b56a4a9f8fd326193f4fb060886ae49d7ccbc5bad8492c23aa054bc359671d1d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/Gallery/04-Bambu-first-layer.png"
+    },
+    "mechanical/Decora-B114R-DirectSupport/PETG/BladeLock.stl": {
+      "size": 684,
+      "sha256": "313eae4982dd245c421689d94af3c688b1445e745dc95c17230292c34aa5e8e3",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/PETG/BladeLock.stl"
+    },
+    "mechanical/Decora-B114R-DirectSupport/PETG/FaceSupport.stl": {
+      "size": 832884,
+      "sha256": "024645384f04ed2e2f2c20a698ca6d54e068c0b38061ef16a5827733f08323ad",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/PETG/FaceSupport.stl"
+    },
+    "mechanical/Decora-B114R-DirectSupport/PETG/PocketLeft.stl": {
+      "size": 35684,
+      "sha256": "33e4c1b35643a87fb1e00d4b41f42429fdb5f327f64bca4affc45d497198d036",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/PETG/PocketLeft.stl"
+    },
+    "mechanical/Decora-B114R-DirectSupport/PETG/PocketRight.stl": {
+      "size": 36084,
+      "sha256": "8a867e819970520d1e81805b53ba46a9d9cc05fe49f557153529b6864865a64f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/PETG/PocketRight.stl"
+    },
+    "mechanical/Decora-B114R-DirectSupport/PLA-Window/ClearWindow.stl": {
+      "size": 1484,
+      "sha256": "7f3fccca3b36efdf201e533598b3f3384376980f0319550cf0bd0905a2ae70da",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/Decora-B114R-DirectSupport/PLA-Window/ClearWindow.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/01-R4_Housing.stl": {
+      "size": 977084,
+      "sha256": "fe8994c87c1836c6ee9e0a67c3768c3bf5e5ac43c92066afa7d704e547e70646",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/01-R4_Housing.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/02-Retainer.stl": {
+      "size": 1286984,
+      "sha256": "70abc9146f2004c8a12460977309b5d4eb47d8f79e7b1f77e9b67fe74ad73cb0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/02-Retainer.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/03-R4_LEDRail.stl": {
+      "size": 256084,
+      "sha256": "5382d5bee1304ba27e9d3bd8b8a3eab043f7ec9b5fd59c10d916ff074f274446",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/03-R4_LEDRail.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/04-UpperSupport.stl": {
+      "size": 3084,
+      "sha256": "708bf3c2188a49d835b1dab7ef7b54557f5db55fa408384061c015220e277c9d",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/04-UpperSupport.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/05-LowerSupport.stl": {
+      "size": 3084,
+      "sha256": "2a925c38babc3099df6955cf56b204e6eede001491952ff456b93948e42ea0a4",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/05-LowerSupport.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/06-R4_Spacer1.stl": {
+      "size": 50484,
+      "sha256": "f4b717f48316897bb5a6c0be4fb34948ef037f7b04a2def28e62f80f82304270",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/06-R4_Spacer1.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/07-R4_Spacer2.stl": {
+      "size": 50484,
+      "sha256": "3aff0ebb84b4e678b32251f690db4c04c4bc441387244ca572100c9283fbf3ec",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/07-R4_Spacer2.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/08-RearGrooveMount.stl": {
+      "size": 241384,
+      "sha256": "ecd5b1c359d8eee50ef37274ef790dc0f714f080001bedcf48f830b111a357f3",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/08-RearGrooveMount.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PETG/09-BladeUpperKeeper.stl": {
+      "size": 53084,
+      "sha256": "61289eb216ed2ab39f556ef28dfa8a6107076f1d6e56316f3fe76e587e8ed217",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PETG/09-BladeUpperKeeper.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/PLA-Window/10-QuarterWindow.stl": {
+      "size": 1484,
+      "sha256": "93403ae63cbb368134085183120ea9d900d15fe39a2f5b735b101ceabe86a904",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/PLA-Window/10-QuarterWindow.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-H2C-PETG.3mf": {
+      "size": 2872114,
+      "sha256": "b76922a54b967b5c69071fbef9e6e521241901f680677b5582d3e931d6bf4fe5",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-H2C-PETG.3mf"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-H2C-PLA.3mf": {
+      "size": 63796,
+      "sha256": "bf1f59991a5fa128065c43a9839080ac59d370c1004fe563cf4ae27b6caa8e7b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-H2C-PLA.3mf"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-Quarter-Assembly.FCStd": {
+      "size": 498379,
+      "sha256": "500d28b48df0ecdc460c3b9d55c5f7ddabd8d8c8888c7a28aae35de0fe580c71",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-Quarter-Assembly.FCStd"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-Quarter-Assembly.step": {
+      "size": 4201351,
+      "sha256": "77242cb8993a3d138a869a01c1cbed943a56c96d47f7683f6d47db028bfc0a51",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/R2-Pico-Quarter-Assembly.step"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R1/README.md": {
+      "size": 8903,
+      "sha256": "43df4461fd082e8ca23729f05270281982dbd05fcd85ebd6f9887550b672b1c5",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R1/README.md"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_L_B.stl": {
+      "size": 26084,
+      "sha256": "5e90439bb9e098c70b5ea714063f26cfa2ca3a691c3f94823eabc85c021a29d6",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_L_B.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_L_T.stl": {
+      "size": 26084,
+      "sha256": "5d7c27835dac5f455695acf74b60797a7911dcab6e883d0d4d0c1e121138585c",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_L_T.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_R_B.stl": {
+      "size": 26084,
+      "sha256": "bfdfe52f5561be58b0b896199f292f75461e8da9c026322cb6eb5bdd35fdfcbf",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_R_B.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_R_T.stl": {
+      "size": 26084,
+      "sha256": "7c45aadeedf6ae15087fb006da6769bb0cea13a179f105d40fd0d999482514c6",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeClip_R_T.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeCradle.stl": {
+      "size": 464884,
+      "sha256": "45da7ecc099fa616c2802843ba8136c29a2b62397b6dd98604b54d37018ee067",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/BladeCradle.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_L_B.stl": {
+      "size": 26084,
+      "sha256": "8d2c4977db42960fe723e99ef58543326a71e15274e73176749b96509bb68b93",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_L_B.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_L_T.stl": {
+      "size": 26084,
+      "sha256": "8d2c4977db42960fe723e99ef58543326a71e15274e73176749b96509bb68b93",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_L_T.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_R_B.stl": {
+      "size": 26084,
+      "sha256": "eb8721d56b52cafd39b499ea5b11df989ae1be2f9944695040e62d311fd84c3b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_R_B.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_R_T.stl": {
+      "size": 26084,
+      "sha256": "eb8721d56b52cafd39b499ea5b11df989ae1be2f9944695040e62d311fd84c3b",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/CarrierClip_R_T.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/FloatingCarrierFrame.stl": {
+      "size": 208084,
+      "sha256": "cebfd3a30ca9b6b609d837e538ea655ff028bc4b323faa06e22a87a6e828e195",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/FloatingCarrierFrame.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/FrontHousing.stl": {
+      "size": 1206184,
+      "sha256": "a407cd184069ab80dd991f2a520cf3a7819832dd99853a64f466de5ff7659d24",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/FrontHousing.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PETG/WindowKeeper.stl": {
+      "size": 103284,
+      "sha256": "fecb3e2bb560bd4cbecd35dec85ba4f71b04445090ba17e7794f7550bcc47920",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PETG/WindowKeeper.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/PLA-Window/TransparentCollector.stl": {
+      "size": 4684,
+      "sha256": "76952e938ecc5642a2160a29d2457a9867a819ea8d3b053d7d441cebfefd2604",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/PLA-Window/TransparentCollector.stl"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/R3-Adjustable-Pico-Decora.FCStd": {
+      "size": 493338,
+      "sha256": "bbfc150e6f78333ddaea2349c41e977aeebe9e160b7c93e9d7d99f27ddec789e",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/R3-Adjustable-Pico-Decora.FCStd"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/R3-Adjustable-Pico-Decora.step": {
+      "size": 4251596,
+      "sha256": "eb960c3f9815ce99cc699c178c91feb05d3164386ee596e6db62ac4ebe97d6a0",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/R3-Adjustable-Pico-Decora.step"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/R3-Pico-H2C-PETG.3mf": {
+      "size": 2822565,
+      "sha256": "0327a0347f9dcc06f636e325a3c789da639484f0a23b8782a59850580c768fa3",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/R3-Pico-H2C-PETG.3mf"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/R3-Pico-H2C-PLA.3mf": {
+      "size": 114163,
+      "sha256": "dd65be82fef8588f1fe3735ff664e298eb148a20173d807ab9976d02cfcea92e",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/R3-Pico-H2C-PLA.3mf"
+    },
+    "mechanical/R2-Pico-H2C-Quarter-R3/README.md": {
+      "size": 13168,
+      "sha256": "3b38d6ff177022965b7ef5a69afffd7e947f9d551a8bbde51f7ae82d3c1d4004",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/Mechanical/R2-Pico-H2C-Quarter-R3/README.md"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/DecoraLED-Acrylic8mm-QuarterWindow.FCStd": {
+      "size": 327544,
+      "sha256": "aa6a8601ecda7c4671bacc3b4ce302b26d652c3556e0f24efba326d88bee7a4e",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/DecoraLED-Acrylic8mm-QuarterWindow.FCStd"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/README.md": {
+      "size": 3338,
+      "sha256": "1726001fe5a369d0cac1aec3ed87307eac9c526f08d6460a74bcc1271b2fecad",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/README.md"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/00A-PRINT-FIRST-M3-insert-coupon.3mf": {
+      "size": 783835,
+      "sha256": "9ed79182a6a16c974ab8499f82c3b14433fd50edcbf8390d4f06614ec232d67a",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/00A-PRINT-FIRST-M3-insert-coupon.3mf"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/00A-PRINT-FIRST-M3-insert-coupon.stl": {
+      "size": 612284,
+      "sha256": "3886ef5f1af18cc668d89dad06e0e17633b50d24cbec12b9a4b4fb9b9b0593d2",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/00A-PRINT-FIRST-M3-insert-coupon.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/00B-PRINT-FIRST-QuarterAcrylic-fit-coupon.stl": {
+      "size": 580984,
+      "sha256": "fdee5ce9e296a02bd35bec5df5256c090c3647d69385ba09e5951ed75e63cc71",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/00B-PRINT-FIRST-QuarterAcrylic-fit-coupon.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/00C-PRINT-FIRST-R3-support-socket-clearance-coupon.stl": {
+      "size": 155484,
+      "sha256": "1520ee7532bd33d4f55831a28013c8405860547dd80b687f75654cf189939c53",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/00C-PRINT-FIRST-R3-support-socket-clearance-coupon.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/01-Acrylic8-QuarterWindow-Housing.stl": {
+      "size": 779684,
+      "sha256": "7034d370b97a4ad2c29a14202df72aac844cf1cf99c52c10a15503a80db89cf5",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/01-Acrylic8-QuarterWindow-Housing.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/02-Acrylic8-Quarter-Retainer-rear-down.stl": {
+      "size": 1341084,
+      "sha256": "4e8961b63c0f25fa8d6a1a79bd52275f72865b8c15147fdc85aa446215ec028b",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/02-Acrylic8-Quarter-Retainer-rear-down.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/03-XIAO-carrier-base-down.stl": {
+      "size": 298884,
+      "sha256": "ddc2a27ef30dc43543e0dd9441155ed93ffb2b794686da323e1a8fb08c5140b3",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/03-XIAO-carrier-base-down.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/04-Carrier-spacer-1.stl": {
+      "size": 42084,
+      "sha256": "8109d09e5f2e05159d9b08cccae0873be40dc5e01a4ccc00d96429782e797321",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/04-Carrier-spacer-1.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/04-Carrier-spacer-2.stl": {
+      "size": 42084,
+      "sha256": "c70ce92962aa72776b256e01205f40ff0f23815e9466c71515d1253db82e3692",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/04-Carrier-spacer-2.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/05-PCB-keeper-1-flat-face-down.stl": {
+      "size": 71684,
+      "sha256": "e3a87321d49db0af937baf4c97d5f30ff75b96233904402ed1d834ea4129ece4",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/05-PCB-keeper-1-flat-face-down.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/05-PCB-keeper-2-flat-face-down.stl": {
+      "size": 71684,
+      "sha256": "f31ab97d9bf52a0101f52dea53a2c6fd98a0129544657947862f606ddb288759",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/05-PCB-keeper-2-flat-face-down.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/06-ACRYLIC-DUMMY-QuarterWindow-8mm-rear-face-down.stl": {
+      "size": 1484,
+      "sha256": "d8be664863419f854557515175f920102121172c0736f38fa7f6ebe27dff92a7",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/06-ACRYLIC-DUMMY-QuarterWindow-8mm-rear-face-down.stl"
+    },
+    "mechanical/Acrylic-8mm-QuarterWindow/STLs/07-PRINT-TWO-Acrylic-Support-R3-flat-side-down.stl": {
+      "size": 3084,
+      "sha256": "6a8d75bb8c0e3b4f7dc5dd91947c4fcc79c9738f433db61b59e63d49f7941ee4",
+      "origin": "ledbar",
+      "source": "Acrylic-8mm-QuarterWindow/STLs/07-PRINT-TWO-Acrylic-Support-R3-flat-side-down.stl"
+    },
+    "electronics/original-r2/RGBW30_R2_Blade.kicad_pcb": {
+      "size": 682706,
+      "sha256": "1e4683985e81a6aac78dfa9912fc7c599577107f4d26e5266ee6e5c3e8004f74",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/JLCPCB-Prototype-Submission/Blade/Export-source/RGBW30_R2_Blade.kicad_pcb"
+    },
+    "electronics/original-r2/R2_Compact_Candidate.kicad_pcb": {
+      "size": 391726,
+      "sha256": "6e942cb567b02004d30e56f78895772570fc79d0f264d908286c102d1cb9c56f",
+      "origin": "ledbar",
+      "source": "PCB-SK6812MINI/RGBW30-R2-Waveshare-Backplane/JLCPCB-Prototype-Submission/Carrier/Export-source/R2_Compact_Candidate.kicad_pcb"
+    },
+    "console-mockup/index.html": {
+      "size": 8397,
+      "sha256": "c83a38dcfd0aa4271085a34a9a1b1c3d3c6cebc85e26ba9ce14c6b2abb159862",
+      "origin": "console mockup",
+      "source": "index.html"
+    },
+    "console-mockup/reference.png": {
+      "size": 282971,
+      "sha256": "050021c33f71afa1653c78631440dc9b0bfacc8949f12909266864b830dfe8ad",
+      "origin": "console mockup",
+      "source": "reference.png"
+    },
+    "console-mockup/compact.png": {
+      "size": 264629,
+      "sha256": "d5acf4b0811dc4c43f263ee2bcb1dc7e93c3fe4c26f92f44d80f33a46ff57e28",
+      "origin": "console mockup",
+      "source": "compact.png"
+    },
+    "console-mockup/console-unlabeled.html": {
+      "size": 8530,
+      "sha256": "e3b2358b27c343a88b8fd7b809794f75eec1421e4884b30f1bb9f068ab1f0962",
+      "origin": "console mockup",
+      "source": "console-unlabeled.html"
+    },
+    "console-mockup/compact-unlabeled.png": {
+      "size": 118806,
+      "sha256": "0d020597e4e4538fc0ec6a0752897795db6cf0e6dc2c64655b483a76ee693036",
+      "origin": "console mockup",
+      "source": "compact-unlabeled.png"
+    },
+    "console-mockup/reference-unlabeled.png": {
+      "size": 143476,
+      "sha256": "865bf33d130359ffca5a6b040c3819404824f55dbebff775174ac4bc042dfe45",
+      "origin": "console mockup",
+      "source": "reference-unlabeled.png"
+    },
+    "wled/r1/presets.json": {
+      "size": 313798,
+      "sha256": "becbc4adc7df3d466de6d5be56e52cddb842a60999cb93251b93c03aa2dbcbf1",
+      "origin": "LED Bar WLED preset archive",
+      "source": "presets.json"
+    },
+    "wled/r2/presets.json": {
+      "size": 842591,
+      "sha256": "4aa0ca0f449f6bec5a9a64b425efead58e738b90ceef0088e7e9d5db4eb69616",
+      "origin": "LED Bar WLED preset archive",
+      "source": "presets.json"
+    }
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "PETG": {
+    "delivered": {
+      "name": "KeySlide-Final-H2C-PETG.3mf",
+      "sha256": "01a2e961d4c075cc1b53e8cdbb12f481521bbfca5afdfb2cec33959fbac340d2",
+      "settings": {
+        "printer_model": "Bambu Lab H2C",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_type": [
+          "PETG"
+        ],
+        "nozzle_temperature": [
+          "255",
+          "255",
+          "255"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "255",
+          "255",
+          "255"
+        ],
+        "textured_plate_temp": [
+          "70"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "70"
+        ],
+        "layer_height": "0.2",
+        "initial_layer_print_height": "0.2",
+        "wall_loops": "4",
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "elefant_foot_compensation": "0.15",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_style": "snug",
+        "support_top_z_distance": "0.2",
+        "support_bottom_z_distance": "0.2",
+        "support_object_xy_distance": "0.35",
+        "support_base_pattern_spacing": "3.2",
+        "bridge_speed": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "outer_wall_speed": [
+          "45",
+          "45",
+          "45",
+          "45",
+          "45"
+        ],
+        "brim_type": "auto_brim",
+        "brim_width": "5"
+      },
+      "machine_gcode_sha256": {
+        "machine_start_gcode": "69195dc5b4ba63df63e6355f52a201c0cce28a1e9e62bcfa2a599aae8c476df4",
+        "machine_end_gcode": "97afb0e11dfba801e7cb00fdfc4518ff287d6b1cf4e1be5406ebe64dc1541725",
+        "change_filament_gcode": "708e0e532eb00333c5a63ffffc8c2709e5985c2d3aefd645254941bc7a822684"
+      },
+      "gcode_sha256": "eae800c55d8702bd9435cda827f0b8a1a6bad84cfaccb3da3c9cb08dd9f044f9",
+      "motion_commands": 276537,
+      "meshes": {
+        "OpenRouteMount": {
+          "triangles": 6840,
+          "bounds_mm": [
+            [
+              182.9,
+              126.975,
+              8.881784197001252e-16
+            ],
+            [
+              250.9,
+              232.975,
+              8.8000002
+            ]
+          ],
+          "max_vertex_delta_mm": 2.5303975899305762e-06,
+          "volume_mm3": 18864.25180497432,
+          "mesh_repair_counts": {
+            "face_count": 6840,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "FrontInsert": {
+          "triangles": 11216,
+          "bounds_mm": [
+            [
+              136.10001,
+              126.975,
+              0.0
+            ],
+            [
+              170.9000092,
+              232.975,
+              14.25
+            ]
+          ],
+          "max_vertex_delta_mm": 2.149832395455496e-06,
+          "volume_mm3": 17527.339979641092,
+          "mesh_repair_counts": {
+            "face_count": 11216,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "SaddleRight": {
+          "triangles": 1332,
+          "bounds_mm": [
+            [
+              186.4,
+              87.02498920000001,
+              0.0
+            ],
+            [
+              250.9,
+              114.97499,
+              17.39999962
+            ]
+          ],
+          "max_vertex_delta_mm": 7.523267414367011e-07,
+          "volume_mm3": 2469.0042472052905,
+          "mesh_repair_counts": {
+            "face_count": 1332,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "SaddleLeft": {
+          "triangles": 1332,
+          "bounds_mm": [
+            [
+              109.9,
+              87.02499,
+              0.0
+            ],
+            [
+              174.4,
+              114.9749908,
+              17.39999962
+            ]
+          ],
+          "max_vertex_delta_mm": 7.523295652033611e-07,
+          "volume_mm3": 2469.004447779173,
+          "mesh_repair_counts": {
+            "face_count": 1332,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "ShoeLeft": {
+          "triangles": 688,
+          "bounds_mm": [
+            [
+              117.60001,
+              131.01077,
+              0.0
+            ],
+            [
+              124.10001,
+              203.1607716,
+              5.5999999
+            ]
+          ],
+          "max_vertex_delta_mm": 1.5609071053526876e-06,
+          "volume_mm3": 1137.1464333268098,
+          "mesh_repair_counts": {
+            "face_count": 688,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "ShoeRight": {
+          "triangles": 688,
+          "bounds_mm": [
+            [
+              99.10002,
+              132.09637,
+              0.0
+            ],
+            [
+              105.60002,
+              204.2463716,
+              5.5999999
+            ]
+          ],
+          "max_vertex_delta_mm": 1.5609055597328424e-06,
+          "volume_mm3": 1137.146381895255,
+          "mesh_repair_counts": {
+            "face_count": 688,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        }
+      },
+      "estimated_s": 10355,
+      "estimated_g": 44.55,
+      "support_used": true,
+      "supports_by_object": {
+        "OpenRouteMount": {},
+        "FrontInsert": {
+          "Support": {
+            "moves": 1433,
+            "filament_mm": 307.5553,
+            "path_mm": 7984.646,
+            "estimated_grams": 0.93949
+          },
+          "Support transition": {
+            "moves": 451,
+            "filament_mm": 53.8319,
+            "path_mm": 1353.354,
+            "estimated_grams": 0.16444
+          },
+          "Support interface": {
+            "moves": 881,
+            "filament_mm": 105.41,
+            "path_mm": 2658.386,
+            "estimated_grams": 0.322
+          }
+        },
+        "SaddleRight": {
+          "Support": {
+            "moves": 1763,
+            "filament_mm": 316.5422,
+            "path_mm": 8223.754,
+            "estimated_grams": 0.96694
+          },
+          "Support interface": {
+            "moves": 368,
+            "filament_mm": 36.4786,
+            "path_mm": 997.368,
+            "estimated_grams": 0.11143
+          },
+          "Support transition": {
+            "moves": 212,
+            "filament_mm": 18.7352,
+            "path_mm": 510.039,
+            "estimated_grams": 0.05723
+          }
+        },
+        "SaddleLeft": {
+          "Support": {
+            "moves": 1776,
+            "filament_mm": 311.9979,
+            "path_mm": 8107.647,
+            "estimated_grams": 0.95306
+          },
+          "Support interface": {
+            "moves": 356,
+            "filament_mm": 36.3072,
+            "path_mm": 993.453,
+            "estimated_grams": 0.11091
+          },
+          "Support transition": {
+            "moves": 213,
+            "filament_mm": 18.7121,
+            "path_mm": 509.201,
+            "estimated_grams": 0.05716
+          }
+        },
+        "ShoeLeft": {
+          "Support transition": {
+            "moves": 141,
+            "filament_mm": 11.55,
+            "path_mm": 379.783,
+            "estimated_grams": 0.03528
+          },
+          "Support interface": {
+            "moves": 266,
+            "filament_mm": 22.369,
+            "path_mm": 735.549,
+            "estimated_grams": 0.06833
+          }
+        },
+        "ShoeRight": {
+          "Support transition": {
+            "moves": 142,
+            "filament_mm": 11.4448,
+            "path_mm": 376.33,
+            "estimated_grams": 0.03496
+          },
+          "Support interface": {
+            "moves": 262,
+            "filament_mm": 22.4758,
+            "path_mm": 739.064,
+            "estimated_grams": 0.06866
+          }
+        }
+      },
+      "segments_in_protected_regions": {
+        "FrontInsert": 0,
+        "SaddleRight": 0,
+        "ShoeRight": 0,
+        "SaddleLeft": 0,
+        "ShoeLeft": 0
+      }
+    },
+    "resliced": {
+      "name": "Resliced.3mf",
+      "sha256": "45c49aa7a5e47ad1be51bfb77ecb4ed996979997bedbe2729cc802693affd4f4",
+      "settings": {
+        "printer_model": "Bambu Lab H2C",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_type": [
+          "PETG"
+        ],
+        "nozzle_temperature": [
+          "255",
+          "255",
+          "255"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "255",
+          "255",
+          "255"
+        ],
+        "textured_plate_temp": [
+          "70"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "70"
+        ],
+        "layer_height": "0.2",
+        "initial_layer_print_height": "0.2",
+        "wall_loops": "4",
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "elefant_foot_compensation": "0.15",
+        "enable_support": "1",
+        "support_type": "normal(auto)",
+        "support_style": "snug",
+        "support_top_z_distance": "0.2",
+        "support_bottom_z_distance": "0.2",
+        "support_object_xy_distance": "0.35",
+        "support_base_pattern_spacing": "3.2",
+        "bridge_speed": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "outer_wall_speed": [
+          "45",
+          "45",
+          "45",
+          "45",
+          "45"
+        ],
+        "brim_type": "auto_brim",
+        "brim_width": "5"
+      },
+      "machine_gcode_sha256": {
+        "machine_start_gcode": "69195dc5b4ba63df63e6355f52a201c0cce28a1e9e62bcfa2a599aae8c476df4",
+        "machine_end_gcode": "97afb0e11dfba801e7cb00fdfc4518ff287d6b1cf4e1be5406ebe64dc1541725",
+        "change_filament_gcode": "708e0e532eb00333c5a63ffffc8c2709e5985c2d3aefd645254941bc7a822684"
+      },
+      "gcode_sha256": "7f9fef3f1ccabeb80eb08218c3af1f8286ee9045fb5bcede28e9805ed11b41cc",
+      "motion_commands": 276514,
+      "meshes": {
+        "OpenRouteMount": {
+          "triangles": 6840,
+          "bounds_mm": [
+            [
+              182.9,
+              126.975,
+              0.0
+            ],
+            [
+              250.9,
+              232.975,
+              8.8000002
+            ]
+          ],
+          "max_vertex_delta_mm": 2.5303975899305762e-06,
+          "volume_mm3": 18864.25180497432,
+          "mesh_repair_counts": {
+            "face_count": 6840,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "FrontInsert": {
+          "triangles": 11216,
+          "bounds_mm": [
+            [
+              136.1000104,
+              126.975,
+              0.0
+            ],
+            [
+              170.9000096,
+              232.975,
+              14.25
+            ]
+          ],
+          "max_vertex_delta_mm": 2.149832395455496e-06,
+          "volume_mm3": 17527.33997964107,
+          "mesh_repair_counts": {
+            "face_count": 11216,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "SaddleRight": {
+          "triangles": 1332,
+          "bounds_mm": [
+            [
+              186.4,
+              87.0249896,
+              0.0
+            ],
+            [
+              250.9,
+              114.9749904,
+              17.39999962
+            ]
+          ],
+          "max_vertex_delta_mm": 7.523267414367011e-07,
+          "volume_mm3": 2469.0042472052914,
+          "mesh_repair_counts": {
+            "face_count": 1332,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "SaddleLeft": {
+          "triangles": 1332,
+          "bounds_mm": [
+            [
+              109.9,
+              87.0249896,
+              0.0
+            ],
+            [
+              174.4,
+              114.9749904,
+              17.39999962
+            ]
+          ],
+          "max_vertex_delta_mm": 7.523295652033611e-07,
+          "volume_mm3": 2469.004447779173,
+          "mesh_repair_counts": {
+            "face_count": 1332,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "ShoeLeft": {
+          "triangles": 688,
+          "bounds_mm": [
+            [
+              117.60001,
+              131.0107702,
+              0.0
+            ],
+            [
+              124.10001,
+              203.1607718,
+              5.5999999
+            ]
+          ],
+          "max_vertex_delta_mm": 1.5609071053526876e-06,
+          "volume_mm3": 1137.1464333268098,
+          "mesh_repair_counts": {
+            "face_count": 688,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        },
+        "ShoeRight": {
+          "triangles": 688,
+          "bounds_mm": [
+            [
+              99.10002,
+              132.0963702,
+              0.0
+            ],
+            [
+              105.60002,
+              204.2463718,
+              5.5999999
+            ]
+          ],
+          "max_vertex_delta_mm": 1.5609055597328424e-06,
+          "volume_mm3": 1137.146381895255,
+          "mesh_repair_counts": {
+            "face_count": 688,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        }
+      },
+      "estimated_s": 10354,
+      "estimated_g": 44.55,
+      "support_used": true,
+      "supports_by_object": {
+        "OpenRouteMount": {},
+        "FrontInsert": {
+          "Support": {
+            "moves": 1424,
+            "filament_mm": 307.555,
+            "path_mm": 7984.638,
+            "estimated_grams": 0.93949
+          },
+          "Support transition": {
+            "moves": 452,
+            "filament_mm": 53.8319,
+            "path_mm": 1353.354,
+            "estimated_grams": 0.16444
+          },
+          "Support interface": {
+            "moves": 882,
+            "filament_mm": 105.4101,
+            "path_mm": 2658.383,
+            "estimated_grams": 0.322
+          }
+        },
+        "SaddleRight": {
+          "Support": {
+            "moves": 1763,
+            "filament_mm": 316.5422,
+            "path_mm": 8223.753,
+            "estimated_grams": 0.96694
+          },
+          "Support interface": {
+            "moves": 368,
+            "filament_mm": 36.4786,
+            "path_mm": 997.369,
+            "estimated_grams": 0.11143
+          },
+          "Support transition": {
+            "moves": 212,
+            "filament_mm": 18.7351,
+            "path_mm": 510.04,
+            "estimated_grams": 0.05723
+          }
+        },
+        "SaddleLeft": {
+          "Support": {
+            "moves": 1776,
+            "filament_mm": 311.9979,
+            "path_mm": 8107.647,
+            "estimated_grams": 0.95306
+          },
+          "Support interface": {
+            "moves": 356,
+            "filament_mm": 36.3072,
+            "path_mm": 993.447,
+            "estimated_grams": 0.11091
+          },
+          "Support transition": {
+            "moves": 213,
+            "filament_mm": 18.7121,
+            "path_mm": 509.2,
+            "estimated_grams": 0.05716
+          }
+        },
+        "ShoeLeft": {
+          "Support transition": {
+            "moves": 141,
+            "filament_mm": 11.55,
+            "path_mm": 379.783,
+            "estimated_grams": 0.03528
+          },
+          "Support interface": {
+            "moves": 266,
+            "filament_mm": 22.369,
+            "path_mm": 735.549,
+            "estimated_grams": 0.06833
+          }
+        },
+        "ShoeRight": {
+          "Support transition": {
+            "moves": 142,
+            "filament_mm": 11.4448,
+            "path_mm": 376.334,
+            "estimated_grams": 0.03496
+          },
+          "Support interface": {
+            "moves": 262,
+            "filament_mm": 22.4759,
+            "path_mm": 739.065,
+            "estimated_grams": 0.06866
+          }
+        }
+      },
+      "segments_in_protected_regions": {
+        "FrontInsert": 0,
+        "SaddleRight": 0,
+        "ShoeRight": 0,
+        "SaddleLeft": 0,
+        "ShoeLeft": 0
+      }
+    }
+  },
+  "PLA": {
+    "delivered": {
+      "name": "KeySlide-Final-H2C-PLA.3mf",
+      "sha256": "4ceb6b8ca725a93ab0cdb33003522ca505d1ae9d75094a7516ea9c83fadea385",
+      "settings": {
+        "printer_model": "Bambu Lab H2C",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_type": [
+          "PLA"
+        ],
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ],
+        "layer_height": "0.2",
+        "initial_layer_print_height": "0.2",
+        "wall_loops": "4",
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "elefant_foot_compensation": "0.15",
+        "enable_support": "0",
+        "support_type": "normal(auto)",
+        "support_style": "default",
+        "support_top_z_distance": "0.2",
+        "support_bottom_z_distance": "0.2",
+        "support_object_xy_distance": "0.35",
+        "support_base_pattern_spacing": "2.5",
+        "bridge_speed": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "outer_wall_speed": [
+          "45",
+          "45",
+          "45",
+          "45",
+          "45"
+        ],
+        "brim_type": "auto_brim",
+        "brim_width": "5"
+      },
+      "machine_gcode_sha256": {
+        "machine_start_gcode": "69195dc5b4ba63df63e6355f52a201c0cce28a1e9e62bcfa2a599aae8c476df4",
+        "machine_end_gcode": "97afb0e11dfba801e7cb00fdfc4518ff287d6b1cf4e1be5406ebe64dc1541725",
+        "change_filament_gcode": "708e0e532eb00333c5a63ffffc8c2709e5985c2d3aefd645254941bc7a822684"
+      },
+      "gcode_sha256": "c8eb36970254acdd676bf8cf6c4ba7dc0ab15948cfc123c68cf0d4b48ea5785e",
+      "motion_commands": 15361,
+      "meshes": {
+        "TransparentCollector": {
+          "triangles": 28,
+          "bounds_mm": [
+            [
+              168.90001,
+              132.35001,
+              0.0
+            ],
+            [
+              181.1000098,
+              187.6500092,
+              11.60000038
+            ]
+          ],
+          "max_vertex_delta_mm": 4.613336587601092e-07,
+          "volume_mm3": 7098.918053595194,
+          "mesh_repair_counts": {
+            "face_count": 28,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        }
+      },
+      "estimated_s": 2366,
+      "estimated_g": 8.75,
+      "support_used": false,
+      "supports_by_object": {
+        "TransparentCollector": {}
+      },
+      "segments_in_protected_regions": {}
+    },
+    "resliced": {
+      "name": "Resliced.3mf",
+      "sha256": "84dc163f321c3921ea4b23a56d8f640b29e2d4258c98e8d6a31d7f56c9915c99",
+      "settings": {
+        "printer_model": "Bambu Lab H2C",
+        "nozzle_diameter": [
+          "0.4",
+          "0.4"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_type": [
+          "PLA"
+        ],
+        "nozzle_temperature": [
+          "220",
+          "220",
+          "220"
+        ],
+        "nozzle_temperature_initial_layer": [
+          "220",
+          "220",
+          "220"
+        ],
+        "textured_plate_temp": [
+          "55"
+        ],
+        "textured_plate_temp_initial_layer": [
+          "55"
+        ],
+        "layer_height": "0.2",
+        "initial_layer_print_height": "0.2",
+        "wall_loops": "4",
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "elefant_foot_compensation": "0.15",
+        "enable_support": "0",
+        "support_type": "normal(auto)",
+        "support_style": "default",
+        "support_top_z_distance": "0.2",
+        "support_bottom_z_distance": "0.2",
+        "support_object_xy_distance": "0.35",
+        "support_base_pattern_spacing": "2.5",
+        "bridge_speed": [
+          "50",
+          "50",
+          "50",
+          "50",
+          "50"
+        ],
+        "outer_wall_speed": [
+          "45",
+          "45",
+          "45",
+          "45",
+          "45"
+        ],
+        "brim_type": "auto_brim",
+        "brim_width": "5"
+      },
+      "machine_gcode_sha256": {
+        "machine_start_gcode": "69195dc5b4ba63df63e6355f52a201c0cce28a1e9e62bcfa2a599aae8c476df4",
+        "machine_end_gcode": "97afb0e11dfba801e7cb00fdfc4518ff287d6b1cf4e1be5406ebe64dc1541725",
+        "change_filament_gcode": "708e0e532eb00333c5a63ffffc8c2709e5985c2d3aefd645254941bc7a822684"
+      },
+      "gcode_sha256": "35a223cbc0666336b12ed0ec7a9e41135ca86ae31d0b9a8f5a1abefb45528a7f",
+      "motion_commands": 15361,
+      "meshes": {
+        "TransparentCollector": {
+          "triangles": 28,
+          "bounds_mm": [
+            [
+              168.9000101,
+              132.3500104,
+              0.0
+            ],
+            [
+              181.1000099,
+              187.6500096,
+              11.60000038
+            ]
+          ],
+          "max_vertex_delta_mm": 4.613336587601092e-07,
+          "volume_mm3": 7098.918053595194,
+          "mesh_repair_counts": {
+            "face_count": 28,
+            "edges_fixed": 0,
+            "degenerate_facets": 0,
+            "facets_removed": 0,
+            "facets_reversed": 0,
+            "backwards_edges": 0
+          }
+        }
+      },
+      "estimated_s": 2366,
+      "estimated_g": 8.75,
+      "support_used": false,
+      "supports_by_object": {
+        "TransparentCollector": {}
+      },
+      "segments_in_protected_regions": {}
+    }
+  },
+  "visualized_ROI": {
+    "Optic throat": {
+      "Delivered": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      },
+      "Resliced": {
+        "Support": 0,
+        "Support interface": 0,
+        "Support transition": 0
+      }
+    },
+    "Upper screw seats": {
+      "Delivered": {
+        "Support": 467,
+        "Support interface": 116,
+        "Support transition": 67
+      },
+      "Resliced": {
+        "Support": 467,
+        "Support interface": 116,
+        "Support transition": 67
+      }
+    },
+    "Saddle blade flats": {
+      "Delivered": {
+        "Support": 0,
+        "Support interface": 17,
+        "Support transition": 0
+      },
+      "Resliced": {
+        "Support": 0,
+        "Support interface": 17,
+        "Support transition": 0
+      }
+    },
+    "Shoe carrier flats": {
+      "Delivered": {
+        "Support": 0,
+        "Support interface": 15,
+        "Support transition": 0
+      },
+      "Resliced": {
+        "Support": 0,
+        "Support interface": 15,
+        "Support transition": 0
+      }
+    },
+    "Saddle bridge ramp": {
+      "Delivered": {
+        "Support": 38,
+        "Support interface": 24,
+        "Support transition": 12
+      },
+      "Resliced": {
+        "Support": 38,
+        "Support interface": 24,
+        "Support transition": 12
+      }
+    },
+    "Shoe key support": {
+      "Delivered": {
+        "Support": 0,
+        "Support interface": 52,
+        "Support transition": 32
+      },
+      "Resliced": {
+        "Support": 0,
+        "Support interface": 52,
+        "Support transition": 32
+      }
+    }
+  },
+  "pass": true,
+  "version": "Bambu Studio 02.09.02.62"
+}

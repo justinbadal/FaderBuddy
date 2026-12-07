@@ -1,0 +1,92 @@
+{
+  "pass_CAD": true,
+  "errors": {},
+  "counts": {
+    "Boolean_checks": 24765,
+    "native_emitter_paths": 30,
+    "aligned_connector_pins": 6
+  },
+  "lands": {
+    "Blade/fore": {
+      "mapped_area_mm2": 72.63,
+      "old_foam_area_mm2": 10.14,
+      "nominal_gap_mm": 0
+    },
+    "Blade/rear": {
+      "mapped_area_mm2": 101.01,
+      "old_foam_area_mm2": 10.14,
+      "nominal_gap_mm": 0.18
+    },
+    "Carrier/rear": {
+      "mapped_area_mm2": 583.77,
+      "old_foam_area_mm2": 9.22,
+      "nominal_gap_mm": 0
+    },
+    "Carrier/fore": {
+      "mapped_area_mm2": 211.12,
+      "old_foam_area_mm2": 9.22,
+      "nominal_gap_mm": 0.2
+    }
+  },
+  "hardware": {
+    "BladeCapRight0": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.62
+    },
+    "BladeCapRight1": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.62
+    },
+    "SlideRight": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.9
+    },
+    "BladeCapLeft0": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.62
+    },
+    "BladeCapLeft1": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.62
+    },
+    "SlideLeft": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.9
+    },
+    "CarrierCapRightLower": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.4
+    },
+    "CarrierCapRightUpper": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.4
+    },
+    "CarrierCapLeftLower": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.4
+    },
+    "CarrierCapLeftUpper": {
+      "thread_overlap_mm": 4.0,
+      "tip_reserve_mm": 0.4
+    }
+  },
+  "adjustment_mm": [
+    -0.89,
+    3.71
+  ],
+  "optic": {
+    "nominal_gap_mm": 0.68,
+    "conditional_min_gap_mm": 0.23,
+    "allowance_mm": {
+      "optic print and flatness": 0.15,
+      "LED body elevation and seating": 0.12,
+      "blade plane": 0.1,
+      "shoulder seating": 0.08
+    },
+    "engineering_screen_only": true
+  },
+  "B114R_static_gauge_interference_mm3": {},
+  "B114R_1mm_unplugged_entry_interference_mm3": {},
+  "cable_qualified": false,
+  "positive_excess_checks": {}
+}
