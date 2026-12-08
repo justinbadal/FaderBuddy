@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Console") (type "KiCad") (uri "${KIPRJMOD}/Console.kicad_sym") (options "") (descr "Console coordinator interface symbols"))
+)

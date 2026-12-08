@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="160mm" viewBox="0 0 1000 640">
+<style>text{font-family:sans-serif;fill:#142430;font-size:17px}.head{font-size:27px;font-weight:bold}.title{font-size:19px;font-weight:bold}.small{font-size:14px}.num{font-size:14px;font-weight:bold}.box{stroke:#294255;stroke-width:2;fill:#f6f8fa}.feed{fill:none;stroke:#bc421d;stroke-width:2.5;marker-end:url(#arrow)}.sig{fill:none;stroke:#1c699d;stroke-width:2.5;stroke-dasharray:6 5;marker-end:url(#arrow)}.gnd{fill:none;stroke:#394654;stroke-width:2;stroke-dasharray:3 3}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path fill="#3a4954" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="1000" height="640" fill="white"/>
+<text x="30" y="42" class="head">Console wiring — power and signal are separate</text>
+<text x="30" y="72">External DC power box lives behind the console. Orange = power. Blue dashed = signal.</text>
+<rect x="25" y="117" width="188" height="94" rx="7" class="box"/>
+<text x="41" y="143" class="title">12 V external brick</text><text x="41" y="169" class="small">Fuse + keyed DC input</text><text x="41" y="191" class="small">Mains stays outside</text>
+<rect x="256" y="101" width="376" height="430" rx="8" fill="#faf7ef" stroke="#887044" stroke-width="2"/>
+<text x="274" y="132" class="title">EXTERNAL FUSED DISTRIBUTOR</text>
+<path d="M213 164H239V194H271" class="feed"/>
+<path d="M239 194V291H271 M239 291V390H271" class="feed"/>
+<g>
+<rect x="274" y="151" width="337" height="87" rx="6" class="box"/>
+<text x="288" y="179" class="title">5V LED converter</text><text x="288" y="203" class="small">4 separately fused outputs: L1–L4 5V</text><text x="288" y="223" class="small">Each blade gets its own power pair</text>
+<rect x="274" y="250" width="337" height="83" rx="6" class="box"/>
+<text x="288" y="278" class="title">6V FADER converter</text><text x="288" y="302" class="small">4 separately fused outputs: M1–M4 6V</text><text x="288" y="322" class="small">Each local motor board: J1/J3 pins 1 and 2</text>
+<rect x="274" y="346" width="337" height="99" rx="6" class="box"/>
+<text x="288" y="374" class="title">5V AUX converter</text><text x="288" y="398" class="small">LOGIC 5V → coordinator J30 (VH)</text><text x="288" y="421" class="small">KNOB 5V → switch → ROB USB-C</text></g>
+<rect x="274" y="467" width="337" height="44" rx="6" class="box"/>
+<text x="288" y="494" class="title">0V common return bus</text>
+<rect x="688" y="101" width="287" height="430" rx="8" fill="#eef6fb" stroke="#537a94" stroke-width="2"/>
+<text x="706" y="132" class="title">INSIDE PRINTED CONSOLE</text>
+<rect x="704" y="151" width="254" height="87" rx="6" class="box"/>
+<text x="718" y="177" class="title">4 × RGBW30 blades</text><text x="718" y="201" class="small">J1: 1+2 = 5V; 3+4 = GND</text><text x="718" y="222" class="small">5 = DATA IN; 6 = leave open</text>
+<path d="M611 194H704" class="feed"/>
+<rect x="704" y="250" width="254" height="83" rx="6" class="box"/>
+<text x="718" y="278" class="title">4 × MF100T PCBs</text><text x="718" y="302" class="small">Separate Vmot feed. JP4 open.</text><text x="718" y="322" class="small">J4/J5 carry 3.3V I/O and I²C</text>
+<path d="M611 291H704" class="feed"/>
+<rect x="704" y="347" width="254" height="74" rx="6" class="box"/>
+<text x="718" y="371" class="title">Rev C coordinator PCB</text><text x="718" y="394" class="small">J21–J24: pin 1 GND, pin 2 DATA</text><text x="718" y="413" class="small">SIGNAL ONLY · no LED 5V</text>
+<path d="M611 377H704" class="feed"/>
+<rect x="704" y="453" width="254" height="58" rx="6" class="box"/>
+<text x="718" y="479" class="title">SmartKnob module</text><text x="718" y="500" class="small">USB-C power, J6 UART only</text>
+<path d="M611 420H648V480H704" class="feed"/>
+<path d="M929 347V333 M958 384H967V205H958" class="sig"/>
+<path d="M611 500H658V544H947" class="gnd"/>
+<text x="30" y="572" class="small">Each powered load has its own return pair to the common bus. The coordinator’s LED GND wire is a signal reference, not a load return.</text>
+<text x="30" y="596" class="small">Labels L1–L4 and M1–M4 go on BOTH harness ends. Confirm physical pin 1 before powering. Connector drawings are not mating-face views.</text>
+<text x="30" y="620" class="small">This is an external wiring plan. Verify fuse/conductor ratings, converter limits and cooling before powering the complete console.</text>
+</svg>

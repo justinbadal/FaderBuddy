@@ -5184,7 +5184,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C191000"
+		(property "LCSC" "C39159"
 			(at 206 87 0)
 			(layer "F.Fab")
 			(hide yes)

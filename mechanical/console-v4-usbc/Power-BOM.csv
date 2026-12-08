@@ -1,0 +1,34 @@
+Qty,Part,Manufacturer MPN or selection,Use
+1,140 W USB-C PD 3.1 EPR charger,Anker 717 model A2341,One rear operating input at 28 V 5 A; verify nameplate
+1,240 W EPR cable,Anker 543 USB-C to USB-C 240 W A80E6,Direct narrow plug; verify shell against 15.2 x 8.8 opening before printing
+1,USB-C EPR sink,Pier42 P42 USB-C PD3.1 EPR Sink r2 AP33771C FA01,Buy assembled at https://lectronz.com/products/usb-c-pd-sink-epr ; select output screw terminal and switches and retain both mounting tabs
+1,Power guard,TI TPS26630-33EVM,Use CH1 only and modify undervoltage threshold per README
+1,UVLO high resistor,1.30 MΩ 1% 0603 Vishay CRCW06031M30FKEA,Replace EVM R2
+1,UVLO low resistor,64.9 kΩ 1% 0603 Vishay CRCW060364K9FKEA,Replace EVM R3
+1,LED power converter,Mean Well RSD-60L-5,18–72 V input; 5 V 12 A rated
+1,Motor power converter,Pololu 5673 D42V110F6,6 V; size motor load against measured current and heat
+1,Auxiliary converter,Pololu 4091 D36V50F5,5 V logic knob fan; isolated from LED positive
+1,Motor shunt,Pololu 3778,4–35 V precision adjustable; 1.5 ohm 15 W resistor bank
+1,Motor reservoir,Panasonic EEU-FR1C102,1000 µF 16 V; parallel at motor bus before branch fuses
+2,Fuse distribution block,Blue Sea 5045,Separate LED and motor banks; cover installed
+1,Star negative bus,Blue Sea 2300,10 ground screws + two studs; cover installed
+1,28 V splitter,WAGO 221-415,Guard output to three DC-DC inputs; retain and label
+1,Aux splitter,WAGO 221-415,Distributes 5 V to three fused aux feeds
+3,Aux fuse holders,Littelfuse 01550300LXN,Two under sled reserve and one restrained to inside wall
+4,Initial LED fuse,Littelfuse ATOF 0287003.PXCN,3 A per branch; measure blade and harness before accepting
+4,Initial motor fuse,Littelfuse ATOF 0287002.PXCN,2 A per branch; not a motor driver current limiter
+1,Initial logic fuse,1 A ATO 32 Vdc rated,Verify against coordinator and connected logic
+1,Initial knob fuse,2 A ATO 32 Vdc rated,Verify actual spin-up and cutoff
+1,Initial fan fuse,1 A ATO 32 Vdc rated,Size wiring for fuse
+1,Rear master switch,APIELE B079HLLDYD 16 mm latching 1NO1NC 12 V ring,Buy at https://www.amazon.com/dp/B079HLLDYD ; choose the 12 V latching variant with pigtail
+1,Ring LED supply,Pololu 4945 U3V16F12,https://www.pololu.com/product/4945 ; boost fused auxiliary 5 V to 12 V for ring only
+1 optional prototype,Surface USB-C inlet extension,YINGAYOU B0HGCVV6RQ 305 mm with 25 x 10.2 mm flange,https://www.amazon.com/dp/B0HGCVV6RQ ; exact variant must document 28 V / 5 A EPR or 240 W EPR; not validated for console operation
+2 optional,USB-C flange screws,Supplied with B0HGCVV6RQ or match its OEM threaded holes,Mount from inside into external flange; check fit and pitch before printing the case
+1,Knob service cut-off,C&K 7301SYZQE,3PDT; disconnect VUSB plus both UART lines; only one set of throws wired
+1,Fan,Sunon MF25100V1-1000U-A99 25 x 25 x 10 mm 5 V,Rear exhaust behind molded grille; restrain in printed corner stops with an internal strap
+6,Case screws,M3 x 32 mm 90-degree flat head,Trim M3 x 35 to suit; verify thread engagement and tip clearance
+32,Sled screws,M3 x 6 mm pan head,Four per insulating sled; confirm no bottom-out in low bosses
+2,Sink screws,M3 x 5 mm pan head and insulating washers,Keep screws off copper; verify short enough for the inserts
+4,LED jack PCB screws,M3 x 5 mm pan head,Mount jack PCB to upper tray bosses; verify tip clearance
+As needed,Heat-set inserts,M3 x 4 mm long x 5 mm OD,Match 4.60 mm pilots; includes upper attachment and sled bosses
+As needed,Power loom,UL1015 16 AWG trunk 18 AWG motor/LED branch 22 AWG low power,Use properly sized crimps and strain relief; keep exposed bus parts covered

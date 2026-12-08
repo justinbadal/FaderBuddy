@@ -1,0 +1,22 @@
+Wire labels,Source,Destination,Voltage and function,Protection or handling
+USB-C IN (optional panel build),YINGAYOU B0HGCVV6RQ rear socket,Its internal USB-C plug into Pier42,28 V / 5 A PD link after negotiation,Use panel extension only after exact variant rating and complete cable-path test; external cable remains 240 W e-marked
+PD1+ / PD1-,Pier42 AP33771C r2 VOUT screw terminal,TI eFuse CH1 T1 pin 2 VIN1 / pin 1 GND,28 V nominal USB-C negotiated,Set P42 for 28 V and 5 A; check labeled VOUT polarity
+P28+ / P28-,TI eFuse CH1 T2 pin 1 VOUT1 / pin 2 GND,Protected distribution bus 28V+ and star return,Protected EPR DC,Use TPS26630 window and 4.5 A limit; no raw input feeds loads
+L-BUCK-IN +/-,Protected 28V+ and star return,Mean Well RSD-60L-5 VIN+/VIN-,28 V protected,Input conductors sized for converter; insulated terminals
+L-BUCK-OUT +/-,Mean Well RSD-60L-5 VOUT+/VOUT-,LED fuse block common feed and star return,5 V isolated output,Bond isolated VOUT- once to star return; never bond positives
+M-BUCK-IN +/-,Protected 28V+ and star return,Pololu #5673 VIN/GND,28 V protected,Follow module input bypass and layout requirements
+M-BUCK-OUT +/-,Pololu #5673 VOUT/GND,Motor fuse block common feed and star return,6 V Vmot,Confirm installed motor rating; no short between Vmot and Vio
+M-CLAMP +/-,6 V motor bus before fuses and star return,Pololu #3778 shunt plus 1000 uF low-ESR reservoir,Regeneration protection,Set shunt to 7.0 V before installing; observe polarity; mount in airflow
+AUX-BUCK-IN +/-,Protected 28V+ and star return,Pololu #4091 VIN/GND,28 V protected,Input bypass per manufacturer
+AUX-BUCK-OUT +/-,Pololu #4091 VOUT/GND,Aux two protected positive outputs plus fan fuse and star return,5 V auxiliary,Do not tie to LED 5 V or USB VBUS
+LOGIC +5 / G,Aux 1 A starting fuse and its star return,Rev C coordinator J30 pins 1 / 2,5 V logic only,J31 shunt installed normal; remove it before DevKit USB programming
+KNOB +5 / G,Aux 2 A starting fuse via knob-only DC cut-off and star return,SparkFun ROB-22132 VUSB and GND,5 V knob power,Never allow a programming cable to feed the live installed VUSB; open knob cutoff before attaching USB
+FAN +5 / G,Aux 1 A starting fuse and star return,Sunon MF25100V1-1000U-A99 power pair and Pololu 4945 VIN/GND,5 V fused fan and status branch,Verify fan polarity; retain the regulator in its holder and insulate the pads
+PWR EN / G,TI CH1 TP2 SHDNb1 / TP5 GND,APIELE yellow NC / green common,Low-current shutdown input,Verify NC-to-common closes in OFF position; cap blue NO; unplug USB-C before disconnecting this harness
+PWR LED +12 / G,Pololu 4945 VOUT/GND,APIELE red LED+ / black LED−,12 V ring lights after auxiliary output rises,Never connect the lamp to 28 V; check pinout with meter
+L1-L4 +5 / G,Each LED fuse and dedicated star return,LED jack PCB J11–J14 pins 1 +5 and 2 G,5 V LED power,Use one branch feed per channel; no LED current through Rev C
+L1-L4 SIG,Rev C J21–J24 D pad 2,LED jack PCB J11–J14 pin 3,3.3 V data,Short internal leads; Rev C and LED feeds share star ground
+L1-L4 BLADE,LED jack PCB J1–J4 2x3,Matching blade J1 2x3,One 2x3 cable per blade,All 6 positions straight through; 1+2 +5 V and 3+4 GND and 5 DIN; jack pin 6 NC
+M1-M4 +6 / G,Each corresponding motor fuse and dedicated branch return,Fader J1 or J3 pin 1 Vmot and pin 2 GND,6 V motor only,JP4 OPEN; motors rated for selected voltage only
+M1-M4 IO,Dedicated Rev C J11-J14 to matching fader J4/J5,GND / 3.3 V Vio / SDA / SCL,3.3 V I2C,Use short loom; addresses 0x20-0x23
+K UART,Rev C J6 through two poles of knob switch,ROB-22132 GND / GPIO14 RX / GPIO13 open-drain TX,3.3 V UART,Switch opens both data lines and VUSB; GND remains connected

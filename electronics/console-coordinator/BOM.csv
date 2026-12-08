@@ -1,0 +1,15 @@
+Refs,Qty,Value,Footprint / procurement spec,Assembly notes
+J1 J2,2,DevKit sockets,1x22 2.54 mm vertical female THT,Two separate rows at 22.86 mm centers
+J3,1,OLED,JST XH B7B-XH-A,7 pin top entry
+J5,1,Preset buttons,JST XH B5B-XH-A,5 pin top entry
+J6,1,SmartKnob UART,JST XH B3B-XH-A,3 pin top entry
+J11 J12 J13 J14,4,Fader logic,JST XH B4B-XH-A,4 pin top entry
+J21 J22 J23 J24,4,LED signal,JST XH B2B-XH-A,2 pin top entry
+J30,1,5V logic input,JST VH B2P-VH,3.96 mm pitch; cannot mate with LED signal XH
+J31,1,USB isolation,1x2 2.54 mm male THT plus removable shunt,Remove shunt before USB power
+R1 R2 R3 R4,4,330R,0805 1% resistor,
+R5,1,1k,0805 1% resistor,
+R6,1,4.7k,0805 1% resistor,
+C1,1,10uF,0805 X7R MLCC 16V or higher,
+C2,1,100nF,0805 X7R MLCC 16V or higher,
+Module,1,ESP32-S3-DevKitC-1 v1.1,Espressif DevKit with soldered male headers,Install after mounting carrier screws

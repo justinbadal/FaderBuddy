@@ -1,0 +1,130 @@
+{
+  "C1": {
+    "1": "HOST_5V",
+    "2": "GND"
+  },
+  "C2": {
+    "1": "VIO_3V3",
+    "2": "GND"
+  },
+  "J1": {
+    "1": "VIO_3V3",
+    "10": "PRESET1",
+    "11": "PRESET2",
+    "12": "PRESET3",
+    "15": "PRESET4",
+    "16": "OLED_CS",
+    "17": "OLED_MOSI",
+    "18": "OLED_SCLK",
+    "19": "OLED_DC",
+    "20": "OLED_RST",
+    "21": "HOST_5V",
+    "22": "GND",
+    "4": "FADER_SDA",
+    "5": "FADER_SCL",
+    "6": "PIX1",
+    "7": "PIX2",
+    "8": "PIX3",
+    "9": "PIX4"
+  },
+  "J11": {
+    "1": "GND",
+    "2": "VIO_3V3",
+    "3": "FADER_SDA",
+    "4": "FADER_SCL"
+  },
+  "J12": {
+    "1": "GND",
+    "2": "VIO_3V3",
+    "3": "FADER_SDA",
+    "4": "FADER_SCL"
+  },
+  "J13": {
+    "1": "GND",
+    "2": "VIO_3V3",
+    "3": "FADER_SDA",
+    "4": "FADER_SCL"
+  },
+  "J14": {
+    "1": "GND",
+    "2": "VIO_3V3",
+    "3": "FADER_SDA",
+    "4": "FADER_SCL"
+  },
+  "J2": {
+    "1": "GND",
+    "21": "GND",
+    "22": "GND",
+    "7": "HAPTIC_RX",
+    "8": "HAPTIC_TX"
+  },
+  "J21": {
+    "1": "GND",
+    "2": "DIN_1"
+  },
+  "J22": {
+    "1": "GND",
+    "2": "DIN_2"
+  },
+  "J23": {
+    "1": "GND",
+    "2": "DIN_3"
+  },
+  "J24": {
+    "1": "GND",
+    "2": "DIN_4"
+  },
+  "J3": {
+    "1": "VIO_3V3",
+    "2": "GND",
+    "3": "OLED_MOSI",
+    "4": "OLED_SCLK",
+    "5": "OLED_CS",
+    "6": "OLED_DC",
+    "7": "OLED_RST"
+  },
+  "J30": {
+    "1": "LOGIC_5V_IN",
+    "2": "GND"
+  },
+  "J31": {
+    "1": "LOGIC_5V_IN",
+    "2": "HOST_5V"
+  },
+  "J5": {
+    "1": "PRESET1",
+    "2": "PRESET2",
+    "3": "PRESET3",
+    "4": "PRESET4",
+    "5": "GND"
+  },
+  "J6": {
+    "1": "GND",
+    "2": "KNOB_RX14",
+    "3": "HAPTIC_RX"
+  },
+  "R1": {
+    "1": "PIX1",
+    "2": "DIN_1"
+  },
+  "R2": {
+    "1": "PIX2",
+    "2": "DIN_2"
+  },
+  "R3": {
+    "1": "PIX3",
+    "2": "DIN_3"
+  },
+  "R4": {
+    "1": "PIX4",
+    "2": "DIN_4"
+  },
+  "R5": {
+    "1": "HAPTIC_TX",
+    "2": "KNOB_RX14"
+  },
+  "R6": {
+    "1": "VIO_3V3",
+    "2": "HAPTIC_RX"
+  }
+}
